@@ -1,0 +1,14 @@
+{
+  "pdi": "aebe46f96d3138aa",
+  "card_model": "NVIDIA GeForce RTX 4090 D",
+  "vendor": "NVIDIA",
+  "device_id": "0x2685",
+  "subsystem": "0x10de:0x1697",
+  "vbios": "95.02.74.00.03",
+  "sku_id": 46,
+  "contributed_by": "liuhuanting",
+  "consent": "shared for publication; masked KFUSE only",
+  "capture": "read-only 2026-12-30 via ad102_collect.py",
+  "kfuse": "masked",
+  "defect_profile": "clean TPCs (0 defective); 15 TPCs fuse/OPT cut (GPC0 whole + GPC1..9 TPC0)"
+}
